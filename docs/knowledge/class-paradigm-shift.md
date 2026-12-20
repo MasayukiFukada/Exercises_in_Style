@@ -8,7 +8,7 @@ tags:
   - "paradigm-shift"
   - "class"
   - "future-programming"
-timestamp: "2026-06-27T22:35:00+09:00"
+timestamp: "2026-12-20T18:15:00+09:00"
 ---
 
 # クラスとオブジェクト指向のパラダイムシフト：これからのプログラミングの文体
@@ -23,7 +23,7 @@ timestamp: "2026-06-27T22:35:00+09:00"
 3.  **現実世界のメンタルモデルの投影:**
     「商品」「カート」「顧客」といったドメイン概念をそのままコード上の「オブジェクト」としてマッピングできるため、直感的に設計しやすかった。
 
-このプロジェクトにおける [11. Things (オブジェクト指向)](file:///home/minamo/repository/exercises_in_style/docs/knowledge/style-11-things.md) や [14. Abstract Things (依存性注入)](file:///home/minamo/repository/exercises_in_style/docs/knowledge/style-14-abstract-things.md) は、この伝統的かつ成熟した文体を用いてECショッピングカートを整理する強力さを証明しています。
+このプロジェクトにおける [11. Things (オブジェクト指向)](./style-11-things.md) や [14. Abstract Things (依存性注入)](./style-14-abstract-things.md) は、この伝統的かつ成熟した文体を用いてECショッピングカートを整理する強力さを証明しています。
 
 ---
 
@@ -40,13 +40,13 @@ timestamp: "2026-06-27T22:35:00+09:00"
 ---
 
 ## 3. 「クラスレス」な文体への回帰（本プロジェクトでのアプローチ）
-本プロジェクトで実装した独自拡張を含む全48のスタイルでは、クラスという手段を用いずに「状態遷移」や「ポリモーフィズム」をクリーンに表現する手法をいくつも実践しました。
+本プロジェクトで実装した独自拡張を含む全49のスタイルでは、クラスという手段を用いずに「状態遷移」や「ポリモーフィズム」をクリーンに表現する手法をいくつも実践しました。
 
-*   **データと振る舞いの完全分離 ([06. Pipeline](file:///home/minamo/repository/exercises_in_style/docs/knowledge/style-06-pipeline.md) / [42. Point-free](file:///home/minamo/repository/exercises_in_style/docs/knowledge/style-42-point-free.md) / [47. Functional Core, Imperative Shell](file:///home/minamo/repository/exercises_in_style/docs/knowledge/style-47-functional-core-imperative-shell.md)):**
+*   **データと振る舞いの完全分離 ([06. Pipeline](./style-06-pipeline.md) / [42. Point-free](./style-42-point-free.md) / [47. Functional Core, Imperative Shell](./style-47-functional-core-imperative-shell.md)):**
     データを「不変（Immutable）な単なるレコード」とし、ロジックを「純粋関数（Pure Functions）」とします。状態を隠すのではなく、「古い状態を受け取り、新しい状態を返す」関数の連鎖として表現することで、副作用や並行処理の競合を根本から排除します。
-*   **クロージャによる隠蔽 ([13. Closed Maps](file:///home/minamo/repository/exercises_in_style/docs/knowledge/style-13-closed-maps.md)):**
+*   **クロージャによる隠蔽 ([13. Closed Maps](./style-13-closed-maps.md)):**
     クラス定義を排除し、関数のレキシカルスコープ（クロージャ）を用いてアドホックに状態を閉じ込めます。これにより、重厚なクラス構文を持たない軽量な言語でも、安全な隠蔽を実現します。
-*   **イベントの蓄積と投影 ([43. Event Sourcing](file:///home/minamo/repository/exercises_in_style/docs/knowledge/style-43-event-sourcing.md) / [46. Reactive Streams](file:///home/minamo/repository/exercises_in_style/docs/knowledge/style-46-reactive-streams.md)):**
+*   **イベントの蓄積と投影 ([43. Event Sourcing](./style-43-event-sourcing.md) / [46. Reactive Streams](./style-46-reactive-streams.md)):**
     状態の「更新」そのものを禁止します。状態の変更は「過去の不変のイベント」としてストリームに追記されるだけであり、現在の状態はそれらのリプレイ（scan）によってのみ動的に再現されます。これにより、状態の破壊的更新という概念自体が消滅します。
 
 ---
@@ -71,7 +71,7 @@ timestamp: "2026-06-27T22:35:00+09:00"
 *   **「明示的な型」と「純粋関数」の圧倒的優位性:**
     「入力と出力の型が厳密に定義され、副作用を持たない関数（Pipeline）」は、コンテキストがその場（局所的）で完結しているため、LLMが最も正確にコードを生成でき、AIエージェントによる自動テスト・デバッグのループも容易に回りやすくなります。
 *   **名前（仮引数や変数）の重要性:**
-    AIはコードの「名前（意味）」を頼りに推論を行います。[42. Point-free](file:///home/minamo/repository/exercises_in_style/docs/knowledge/style-42-point-free.md) のように名前を一切排除する極端なスタイルはAIを混乱させますが、適切な型と純粋関数で組まれたクラスレス設計は、AIにとっても人間にとっても最高の「読み書きの文体」となります。
+    AIはコードの「名前（意味）」を頼りに推論を行います。[42. Point-free](./style-42-point-free.md) のように名前を一切排除する極端なスタイルはAIを混乱させますが、適切な型と純粋関数で組まれたクラスレス設計は、AIにとっても人間にとっても最高の「読み書きの文体」となります。
 
 ---
 

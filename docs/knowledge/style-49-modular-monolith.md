@@ -9,7 +9,7 @@ tags:
   - "architecture"
   - "modular-monolith"
   - "ai-driven-development"
-timestamp: "2026-12-20T10:45:00+09:00"
+timestamp: "2026-12-20T18:15:00+09:00"
 ---
 
 # 49. Modular Monolith (モジュラーモノリス)
@@ -36,11 +36,11 @@ timestamp: "2026-12-20T10:45:00+09:00"
 
 ## コードの特徴・解説
 - **モジュール構成**:
-  - `catalog/`: 商品と在庫を所有。公開APIは `listProducts` / `getProduct` / `decrementStock`。
-  - `cart/`: カート明細を所有。商品情報は呼び出し側がスナップショットとして渡すため、catalog への依存を持たない。
-  - `checkout/`: 割引計算と注文確定。cart と catalog の公開APIだけに依存する。
+  - `catalog/`: 商品と在庫を所有。公開APIは `listProducts` / `getProduct` / `decrementStock`。公開APIの引数・戻り値ともに公開型 `ProductView` で閉じ（内部型 `ProductRecord` を露出させない）、`decrementStock` は全件事前検証（重複ID合算・正整数チェック含む）後のアトミック減算を行う。
+  - `cart/`: カート明細を所有。商品情報は呼び出し側がスナップショットとして渡すため、catalog への依存を持たない。数量には正整数チェックを適用する。
+  - `checkout/`: 割引計算と注文確定（空カートでのチェックアウトを拒否するガードを持つ）。cart と catalog の公開APIだけに依存する。
 - **境界検査 (`check-boundaries.ts`)**:
-  全 `.ts` ファイルの import を走査し、他モジュールの `internal.ts` を参照していたら違反として exit 1 で落とす。正常時は「境界違反なし」と表示する。
+  TypeScript AST（`ts.createSourceFile`）で全 `.ts` ファイルの静的 `import`・副作用 `import`・`export ... from`・`import = require`・`require()`・動的 `import()` を走査し、拡張子正規化の上で他モジュールの公開API以外への参照を違反として exit 1 で落とす。正常時は「境界違反なし」と表示する。
 
 ---
 
