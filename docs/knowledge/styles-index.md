@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "Programming Styles Index"
-description: "「Exercises in Programming Style」で取り扱われている全48のプログラミングスタイル（本家41 ＋ 独自追加7）の一覧と、プロジェクト内の実装・解説へのインデックスです。"
+description: "「Exercises in Programming Style」で取り扱われている全49のプログラミングスタイル（本家41 ＋ 独自追加8）の一覧と、プロジェクト内の実装・解説へのインデックスです。"
 resource: "https://github.com/crista/exercises-in-programming-style"
 tags:
   - "exercises-in-style"
@@ -11,7 +11,7 @@ timestamp: "2026-06-27T22:22:00+09:00"
 ---
 
 ## プログラミングスタイルの総合評価・メタ分析
-全48個（本家41 ＋ 独自追加7）のプログラミングスタイルを多角的に分析し、実務やAI駆動開発に役立てるためのドキュメント群です。
+全49個（本家41 ＋ 独自追加8）のプログラミングスタイルを多角的に分析し、実務やAI駆動開発に役立てるためのドキュメント群です。
 *   **[2026年秋版：自律エージェント・推論モデル時代におけるプログラミングスタイル再評価](./style-ranking-2026-agentic-era.md)**: AIの進化（長文脈・推論モデル・プロンプトキャッシュ・自律エージェント）を踏まえた最新のスタイル再評価。
 *   **[プログラミングスタイル総合評価・ランキング (2026年6月初版)](./style-ranking.md)**: 4つの軸（拡張性、テスタビリティ、AI親和性、可読性）での総合評価とベスト/ワーストスタイル。
 *   **[プログラミングスタイル実装・設計リファレンスガイド](./style-implementation-guide.md)**: 各スタイルを実装・設計する際の本質的制約とコードの急所（ハマりどころ）をまとめたガイド。
@@ -22,7 +22,7 @@ timestamp: "2026-06-27T22:22:00+09:00"
 
 # プログラミングスタイル一覧 (Programming Styles Index)
 
-書籍『プログラミングの文体練習（Exercises in Programming Style）』の公式スタイルと、本プロジェクト独自の追加スタイルを合わせた**全48種類（本家41スタイル ＋ 独自追加7スタイル）**の一覧です。
+書籍『プログラミングの文体練習（Exercises in Programming Style）』の公式スタイルと、本プロジェクト独自の追加スタイルを合わせた**全49種類（本家41スタイル ＋ 独自追加8スタイル）**の一覧です。
 
 本プロジェクトにおいて、各スタイルを実装し自分なりに消化したドキュメントへのリンクを順次追加していきます。
 
@@ -196,8 +196,8 @@ timestamp: "2026-06-27T22:22:00+09:00"
     *   **実行コマンド:** `mise exec -- npx ts-node 41-convolutions/main.ts`
     *   **解説:** [style-41-convolutions.md](./style-41-convolutions.md)
 
-## Part XI: Extensions (追加・拡張スタイル: 全7種)
-本プロジェクトで独自に追加した、書籍の演習課題や現代的な設計パラダイム・AIエージェント時代に基づくスタイル（42〜48）。
+## Part XI: Extensions (追加・拡張スタイル: 全8種)
+本プロジェクトで独自に追加した、書籍の演習課題や現代的な設計パラダイム・AIエージェント時代に基づくスタイル（42〜49）。
 
 *   **42. Point-free (ポイントフリー)**
     *   **制約:** 変数宣言や引数の命名を一切禁止し、カリー化された関数と関数合成（pipe）のみで構築する。
@@ -227,4 +227,7 @@ timestamp: "2026-06-27T22:22:00+09:00"
     *   **制約:** 各機能をスキーマ付きToolとして公開し、自律エージェントがReAct推論ループ（Thought -> Action -> Observation）でゴールを達成する（2026年スナップショット）。
     *   **実行コマンド:** `mise exec -- npx ts-node 48-agentic-tool-use/main.ts`
     *   **解説:** [style-48-agentic-tool-use.md](./style-48-agentic-tool-use.md)
-
+*   **49. Modular Monolith (モジュラーモノリス)**
+    *   **制約:** デプロイ単位は単一プロセスのままドメイン単位のモジュールに分割し、他モジュールへは公開API（index.ts）経由でのみ触れる。境界は機械的検査で強制する。
+    *   **実行コマンド:** `mise exec -- npx ts-node 49-modular-monolith/main.ts`
+    *   **解説:** [style-49-modular-monolith.md](./style-49-modular-monolith.md)

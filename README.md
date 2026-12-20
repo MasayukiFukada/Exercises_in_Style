@@ -1,6 +1,6 @@
 # Exercises in Programming Style (TypeScript / Shopping Cart)
 
-このプロジェクトは、Cristina Videira Lopes 著の名著 **『プログラミングの文体練習 (Exercises in Programming Style)』** に登場する公式スタイルと独自追加スタイルを合わせた**全48種類（本家41スタイル ＋ 独自追加7スタイル）**を、現代的なプログラミング言語である **TypeScript (Node.js)** を用いて再実装し、それぞれの設計思想や制約を深く学ぶことを目的としたプロジェクトです。
+このプロジェクトは、Cristina Videira Lopes 著の名著 **『プログラミングの文体練習 (Exercises in Programming Style)』** に登場する公式スタイルと独自追加スタイルを合わせた**全49種類（本家41スタイル ＋ 独自追加8スタイル）**を、現代的なプログラミング言語である **TypeScript (Node.js)** を用いて再実装し、それぞれの設計思想や制約を深く学ぶことを目的としたプロジェクトです。
 
 本家リポジトリでは「単語の出現頻度カウント (Term Frequency)」を題材にしていますが、本プロジェクトではビジネスロジックや状態遷移の比較がしやすい **「ECショッピングカート」** を共通の題材として採用しています。
 
@@ -44,7 +44,7 @@ mise exec -- npx ts-node 06-pipeline/main.ts
 
 ## 📚 プログラミングスタイル一覧とドキュメント
 
-実装された全48種類（本家41 ＋ 独自追加7）のスタイルの一覧、実行コマンド、および各スタイルを自分なりに消化・考察したドキュメントへのリンクは、インデックスにまとめられています。
+実装された全49種類（本家41 ＋ 独自追加8）のスタイルの一覧、実行コマンド、および各スタイルを自分なりに消化・考察したドキュメントへのリンクは、インデックスにまとめられています。
 
 *   **[プログラミングスタイル一覧 (インデックス)](docs/knowledge/styles-index.md)**
     *   **Part I: Historical** (歴史的スタイル: `01. Good Old Times`, `02. Go Forth`)
@@ -57,13 +57,13 @@ mise exec -- npx ts-node 06-pipeline/main.ts
     *   **Part VIII: Concurrency** (並行性: `29`〜`32`)
     *   **Part IX: Interactivity** (インタラクティブ性: `33`〜`34`)
     *   **Part X: Machine Learning / Neural Networks** (ニューラルネットワーク: `35`〜`41`)
-    *   **Part XI: Extensions** (追加・拡張スタイル 全7種: `42. Point-free`〜`48. Agentic Tool Use`)
+    *   **Part XI: Extensions** (追加・拡張スタイル 全8種: `42. Point-free`〜`49. Modular Monolith`)
 
 ---
 
 ## 🏆 メタ分析・評価・実装リファレンス
 
-全48個のスタイルを多角的に分析・評価し、実務での活用や設計・実装時に役立てるためのドキュメント群です。
+全49個のスタイルを多角的に分析・評価し、実務での活用や設計・実装時に役立てるためのドキュメント群です。
 
 *   **[2026年秋版：自律エージェント・推論モデル時代におけるプログラミングスタイル再評価](docs/knowledge/style-ranking-2026-agentic-era.md)**: AIの進化（長文脈・推論モデル・プロンプトキャッシュ・自律エージェント）を踏まえた最新のスタイル再評価。
 *   **[プログラミングスタイル総合評価・ランキング (2026年6月初版)](docs/knowledge/style-ranking.md)**: 拡張性、テスタビリティ、AI親和性、可読性の4つの軸で評価し、実務やAI駆動開発に役立つベスト/ワーストを決定。
