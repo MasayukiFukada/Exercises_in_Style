@@ -49,11 +49,11 @@
 * **Part VIII: Concurrency** (29. Actors, 30. Dataspaces, 31. MapReduce, 32. Hadoop)
 * **Part IX: Interactivity** (33. Trinity, 34. RESTful)
 * **Part X: Machine Learning / Neural Networks** (35. Shallow Dense, 36. Training Shallow Dense, 37. Bowtie, 38. NeuroMonolith, 39. Sliding Window, 40. Recurrent, 41. Convolutions)
-* **Extra / Additional**: (42. Point-Free, 43. Event Sourcing, 44. Tail Recursive, 45. Logic Programming, 46. Reactive Streams, 47. Functional Core Imperative Shell, 48. Agentic Tool Use)
-  * *※全48スタイル（本家41 ＋ 独自追加7）の実装 (`main.ts`)、OKFドキュメント化、インデックス登録、動作検証が完了しています。*
+* **Extra / Additional**: (42. Point-Free, 43. Event Sourcing, 44. Tail Recursive, 45. Logic Programming, 46. Reactive Streams, 47. Functional Core Imperative Shell, 48. Agentic Tool Use, 49. Modular Monolith)
+  * *※全49スタイル（本家41 ＋ 独自追加8）の実装 (`main.ts`)、OKFドキュメント化、インデックス登録、動作検証が完了しています。*
 
 ### 今後のアクション
-* 全48スタイル（本家41 ＋ 独自追加7）の実装とドキュメント化、および2026年秋版再評価ドキュメントの作成が完了しています。
+* 全49スタイル（本家41 ＋ 独自追加8）の実装とドキュメント化、および2026年秋版再評価ドキュメントの作成が完了しています。
 * 今後はリファクタリング、テストの追加、パフォーマンス改善、さらなる新しいエージェント・分散パターンの検証などを進めることが可能です。
 
 ---
