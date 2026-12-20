@@ -18,6 +18,9 @@ export function createCheckout(cart: CartApi, catalog: CatalogApi): CheckoutApi 
   return {
     checkout(): Receipt {
       const items = cart.items();
+      if (items.length === 0) {
+        throw new Error("カートが空です");
+      }
       const subtotal = cart.subtotal();
       const { discount, total } = applyDiscount(subtotal);
       catalog.decrementStock(

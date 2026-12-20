@@ -44,6 +44,10 @@ function main(): void {
   }
 
   const addToCart = (productId: string, quantity: number): void => {
+    if (!Number.isInteger(quantity) || quantity <= 0) {
+      console.log(`  エラー: 数量は1以上の整数を指定してください (${quantity})`);
+      return;
+    }
     const product = catalog.getProduct(productId);
     if (!product) {
       console.log(`  エラー: 商品が存在しません (${productId})`);
